@@ -1,5 +1,10 @@
 # Infinity Launcher
 
+<p align="center">
+  <a href="https://discord.gg/9sYqbujk52"><img src="https://img.shields.io/badge/Discord-Join%20the%20community-5865F2?style=for-the-badge&logo=discord&logoColor=white" alt="Join the Discord"></a>
+</p>
+<p align="center"><b>💬 Find players, get help and hear about new releases first. <a href="https://discord.gg/9sYqbujk52">Join us on Discord</a>.</b></p>
+
 The client that runs on players' computers: a C# WPF launcher, a C hook and a C++ Direct3D 12
 overlay. Players join the official Infinity worlds only; they host none (OD-208). Windows x64; the Windows build also runs through
 Wine/Proton. No game, Azimuth executable, player save or backend service is included.
